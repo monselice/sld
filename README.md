@@ -1,5 +1,7 @@
 # Soldo
 
+> **This project has moved to [github.com/laspezia](https://github.com/laspezia).** All further development will take place there.
+
 Soldo (SLD) is a coin of the CryptoNote family: ring signatures, one-time addresses, a block every 2 minutes. The proof of
 work is Argon2d with 4 MB of memory, any computer can mine.
 
